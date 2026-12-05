@@ -1,0 +1,1 @@
+export function formatMoney(n:number,c="USD"){try{return new Intl.NumberFormat("en-US",{style:"currency",currency:c}).format(n)}catch{return "$"+n.toFixed(2)}}

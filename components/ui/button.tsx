@@ -1,0 +1,1 @@
+import type {ButtonHTMLAttributes} from "react";type Props=ButtonHTMLAttributes<HTMLButtonElement>&{variant?:"primary"|"secondary"|"lime"};export function Button({variant="primary",className="",...props}:Props){return <button className={"btn "+(variant==="secondary"?"secondary ":variant==="lime"?"lime ":"")+className} {...props}/>}

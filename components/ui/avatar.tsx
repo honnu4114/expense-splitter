@@ -1,0 +1,1 @@
+import type {Member} from "@/lib/types";export function Avatar({member,size=36}:{member:Member;size?:number}){return <span className="face" title={member.name} style={{width:size,height:size,fontSize:size<32?10:11}}>{member.avatar}</span>}
